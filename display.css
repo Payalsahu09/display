@@ -1,0 +1,145 @@
+
+
+body {
+    margin: 0;
+    height: 400vh; /* To show scrolling effect for sticky and fixed */
+    background-image: url("./claudio-alba-HXL0jfnGJWY-unsplash.jpg");
+    background-size: contain;
+    background-repeat: no-repeat;
+}
+
+.container {
+    width: 400px;
+    height: 400px;
+    border: 2px solid black;
+    margin-bottom: 50px;
+    background-color: antiquewhite;
+    
+}
+/* Static Position */
+.static-box {
+    position: static;
+    background-color: lightblue;
+    padding: 10px;
+    left: 40px;
+
+}
+/* Relative Position */
+.relative-box {
+    position: relative;
+    left: 300px;
+    top: 60px;
+    background-color: lightcoral;
+    padding: 10px;
+}
+/* Absolute Position */
+.absolute-box {
+    position: absolute;
+    top: 60px;
+    left: 40px;
+    background-color: lightgreen;
+    padding: 10px;
+}
+/* Fixed Position */
+.fixed-box {
+    position: fixed;
+    top: 20px;
+    right: 20px;
+    background-color: gold;
+    padding: 10px;
+
+}
+ /* Sticky Position */
+ .sticky-box {
+    position: sticky;
+    top: 0;
+    background-color: violet;
+    padding: 10px;
+}
+
+/* Z-index container */
+.container1 {
+    position: relative;
+    width: 400px;
+    height: 300px;
+    border: 2px solid black;
+    margin: 20px;
+}
+.box {
+    width: 150px;
+    height: 150px;
+    position: absolute;
+    text-align: center;
+    font-weight: bold;
+    color: aliceblue;
+    
+}
+.box1 {
+    background-color: red;
+    top: 50px;
+    left: 50px;
+    z-index: 7;
+}
+
+.box2 {
+    background-color: blue;
+    top: 80px;
+    left: 80px;
+    z-index: 6; 
+}
+.box3 {
+    background-color: green;
+    top: 110px;
+    left: 110px;
+     z-index: 8;
+}
+
+/* flex container */
+.flex-container{
+    background-color: aquamarine;
+    height: 300px;
+    border: 2px solid red;
+    display: flex;
+    /* flex-direction: row-reverse; */
+    /* justify-content: end; */
+    align-items: center;
+}
+
+ .flex{
+    height: 100px;
+    width: 100px;
+    color: aliceblue;
+}
+
+.fbox1{
+    background-color: blue;
+    align-self: self-start;
+    flex-shrink: 3;
+    /* flex-grow: 3; */
+
+}
+.fbox2{
+    background-color: brown;
+    align-self: self-end;
+    flex-grow: 2;
+}
+
+.fbox3{
+    background-color: rgb(5, 78, 27);
+     
+}
+
+/* media queries */
+.media{
+    background-color: red;
+    height: 300px;
+    width: 300px;
+    color: aliceblue;
+    font-size: larger;
+}
+@media (width : 600px) {
+    .media {
+    background-color : rgb(60, 7, 220);
+    }
+}
+    
